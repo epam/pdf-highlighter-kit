@@ -7,15 +7,15 @@ import {
   Priority,
   RenderingQueue,
   ThumbnailOptions,
-} from '../types';
+} from '../types.js';
 import {
   normalizePDFSource,
   validateBase64PDF,
   extractPDFMetadata,
   detectPDFSourceType,
-} from '../utils/pdf-utils';
-import { getDefaultWorkerCdnUrl } from '../utils/worker-loader-simple';
-import { getOutputScale, OutputScaleOptions } from '../utils/output-scale';
+} from '../utils/pdf-utils.js';
+import { getDefaultWorkerCdnUrl } from '../utils/worker-loader-simple.js';
+import { getOutputScale, OutputScaleOptions } from '../utils/output-scale.js';
 
 if (!pdfjsLib.GlobalWorkerOptions.workerSrc) {
   pdfjsLib.GlobalWorkerOptions.workerSrc = getDefaultWorkerCdnUrl();

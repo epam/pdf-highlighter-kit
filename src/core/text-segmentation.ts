@@ -5,7 +5,7 @@ import {
   Segment,
   InputHighlightData,
   HighlightStyle,
-} from '../types';
+} from '../types.js';
 
 export interface SegmentationPoint {
   globalIndex: number;

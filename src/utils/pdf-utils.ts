@@ -1,4 +1,4 @@
-import type { PDFSource } from '../types';
+import type { PDFSource } from '../types.js';
 
 export const b64toBlob = (
   b64Data: string,

@@ -1,4 +1,4 @@
-import { BoundingBox, ViewportManager as IViewportManager, Priority } from '../types';
+import { BoundingBox, ViewportManager as IViewportManager, Priority } from '../types.js';
 
 export class ViewportManager implements IViewportManager {
   private containerHeight = 0;

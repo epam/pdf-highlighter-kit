@@ -15,7 +15,7 @@ import {
   ThumbnailOptions,
   PageRotationDegrees,
   RotationDirection,
-} from './types';
+} from './types.js';
 
 export interface PDFHighlightViewer {
   init(container: HTMLElement, options?: ViewerOptions): Promise<void>;
