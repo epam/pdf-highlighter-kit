@@ -1,4 +1,4 @@
-import type { HighlightStyle } from '../types';
+import type { HighlightStyle } from '../types.js';
 
 export type ResolvedHighlightStyle = Pick<
   HighlightStyle,

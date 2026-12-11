@@ -1,4 +1,4 @@
-import { getDefaultWorkerCdnUrl } from './utils/worker-loader-simple';
+import { getDefaultWorkerCdnUrl } from './utils/worker-loader-simple.js';
 
 export interface PDFViewerConfig {
   workerSrc?: string | null;

@@ -1,4 +1,4 @@
-import { InputHighlightData, HighlightsIndex, PageBBoxRef, BoundingBox } from '../types';
+import { InputHighlightData, HighlightsIndex, PageBBoxRef, BoundingBox } from '../types.js';
 
 export function buildHighlightsIndex(highlights: InputHighlightData[]): HighlightsIndex {
   const byId = new Map<string, InputHighlightData>();

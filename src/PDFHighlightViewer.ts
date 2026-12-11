@@ -1,4 +1,4 @@
-import { PDFHighlightViewer as IPDFHighlightViewer } from './api';
+import { PDFHighlightViewer as IPDFHighlightViewer } from './api.js';
 import {
   PDFSource,
   ViewerOptions,
@@ -22,32 +22,32 @@ import {
   ThumbnailOptions,
   PageRotationDegrees,
   RotationDirection,
-} from './types';
-import { PDFEngine } from './core/pdf-engine';
-import { ViewportManager } from './core/viewport-manager';
-import { UnifiedLayerBuilder, TextLayerViewport } from './core/unified-layer-builder';
-import { UnifiedInteractionHandler, InteractionCallbacks } from './core/interaction-handler';
-import { PerformanceOptimizer } from './core/performance-optimizer';
-import { buildHighlightsIndex } from './utils/highlight-adapter';
+} from './types.js';
+import { PDFEngine } from './core/pdf-engine.js';
+import { ViewportManager } from './core/viewport-manager.js';
+import { UnifiedLayerBuilder, TextLayerViewport } from './core/unified-layer-builder.js';
+import { UnifiedInteractionHandler, InteractionCallbacks } from './core/interaction-handler.js';
+import { PerformanceOptimizer } from './core/performance-optimizer.js';
+import { buildHighlightsIndex } from './utils/highlight-adapter.js';
 import {
   applyHighlightVisualStyle,
   getHighlightBaseOpacity,
   getHighlightHoverOpacity,
   resolveHighlightStyle,
-} from './utils/highlight-style';
+} from './utils/highlight-style.js';
 import {
   appendLabelIcon,
   applyBaseOutlineStyle,
   applyLabelOutlineStyle,
   applyLabelStyle,
   scaleLabelStyle,
-} from './utils/label-style';
+} from './utils/label-style.js';
 import {
   clockwiseToCcw,
   displayRotationToClockwise,
   rotateBoundingBoxForCcwRotation,
-} from './utils/rotate-bbox';
-import { sumPdfIntrinsicAndUserRotation } from './utils/pdf-rotation-math';
+} from './utils/rotate-bbox.js';
+import { sumPdfIntrinsicAndUserRotation } from './utils/pdf-rotation-math.js';
 
 const CONTAINER_PADDING = 40;
 const ZOOM_STEP = 1.2;

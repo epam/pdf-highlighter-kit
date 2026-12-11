@@ -9,7 +9,7 @@ import {
   HighlightHoverEvent,
   HighlightClickEvent,
   TextSelectionEvent,
-} from '../types';
+} from '../types.js';
 
 export interface InteractionCallbacks {
   onHighlightHover?: (event: HighlightHoverEvent) => void;

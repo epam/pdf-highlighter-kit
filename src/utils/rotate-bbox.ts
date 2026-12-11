@@ -1,6 +1,9 @@
-import type { BoundingBox, PageRotationDegrees } from '../types';
-import { RotationDirection } from '../types';
-import { normalizePdfRotationDegrees, PDF_ROTATION_FULL_CIRCLE_DEGREES } from './pdf-rotation-math';
+import type { BoundingBox, PageRotationDegrees } from '../types.js';
+import { RotationDirection } from '../types.js';
+import {
+  normalizePdfRotationDegrees,
+  PDF_ROTATION_FULL_CIRCLE_DEGREES,
+} from './pdf-rotation-math.js';
 
 /**
  * PDF.js applies viewport rotation clockwise. User display delta is clockwise;
