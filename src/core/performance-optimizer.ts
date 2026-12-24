@@ -5,7 +5,7 @@ import {
   HeavyTask,
   PerformanceMetrics,
   SpatialHit,
-} from '../types';
+} from '../types.js';
 
 export interface SpatialIndex {
   insert(bounds: BoundingBox, data: SpatialHit): void;

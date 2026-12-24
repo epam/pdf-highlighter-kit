@@ -1,5 +1,5 @@
-import type { HighlightLabelStyle, HighlightStyle } from '../types';
-import { sanitizeIconHtml } from './sanitize-icon-html';
+import type { HighlightLabelStyle, HighlightStyle } from '../types.js';
+import { sanitizeIconHtml } from './sanitize-icon-html.js';
 
 function setStyle(
   el: HTMLElement,

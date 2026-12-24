@@ -6,19 +6,19 @@ import {
   InputHighlightData,
   HighlightStyle,
   HighlightLabelStyle,
-} from '../types';
+} from '../types.js';
 import {
   appendLabelIcon,
   applyBaseOutlineStyle,
   applyLabelOutlineStyle,
   applyLabelStyle,
   scaleLabelStyle,
-} from '../utils/label-style';
+} from '../utils/label-style.js';
 import {
   getHighlightBaseOpacity,
   getHighlightHoverOpacity,
   resolveHighlightStyle,
-} from '../utils/highlight-style';
+} from '../utils/highlight-style.js';
 
 /** PDF.js viewport (or compatible) for positioning text in rotated display space. */
 export interface TextLayerViewport {
